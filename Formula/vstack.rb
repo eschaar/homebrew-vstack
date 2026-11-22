@@ -3,16 +3,16 @@ class Vstack < Formula
 
   desc "VS Code-native AI engineering workflow system"
   homepage "https://github.com/eschaar/vstack"
-  url "https://files.pythonhosted.org/packages/d1/18/659f590184fb3c346fe07b2115d26e0df57637fcbce1950ae6890e042d24/vstack-4.1.4.tar.gz"
-  sha256 "1b62f2e2e3a86fe9d65b36cff6016862eb68780506b73fb279c39a769e8e58a7"
+  url "https://files.pythonhosted.org/packages/04/eb/8706d347db70e4981ffb8ec60f8af93ce56db88fee79f3823fc622af66fd/vstack-4.1.5.tar.gz"
+  sha256 "9aa683bf2f2f5e549bf95e910b04012a4d1b898bb6d742af73bad4e1c8f8cd6a"
   license "MIT"
 
   depends_on "libyaml"
   depends_on "python@3.13"
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/05/8e/961c0007c59b8dd7729d542c61a4d537767a59645b82a0b521206e1e25c2/pyyaml-6.0.3.tar.gz"
-    sha256 "d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f"
+    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
+    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
   end
 
   def install

@@ -3,8 +3,8 @@ class Vstack < Formula
 
   desc "VS Code-native AI engineering workflow system"
   homepage "https://github.com/eschaar/vstack"
-  url "https://files.pythonhosted.org/packages/04/eb/8706d347db70e4981ffb8ec60f8af93ce56db88fee79f3823fc622af66fd/vstack-4.1.5.tar.gz"
-  sha256 "9aa683bf2f2f5e549bf95e910b04012a4d1b898bb6d742af73bad4e1c8f8cd6a"
+  url "https://files.pythonhosted.org/packages/12/9b/c91384602a40612e23e27ddc8f6a78e62ededa4671b6c7dcbbc527c4c195/vstack-4.1.6.tar.gz"
+  sha256 "dd8c19b6e112d10b14c5540ec079fdbd11a3ce8b3de18445de10d504f94e4ff7"
   license "MIT"
 
   depends_on "libyaml"
